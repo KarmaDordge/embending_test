@@ -1,0 +1,76 @@
+[
+  {
+    "text": "Физические join - [https://bertwagner.com/posts/visualizing-nested-loops-joins-and-understanding-their-implications/](https://bertwagner.com/posts/visualizing-nested-loops-joins-and-understanding-their-implications/)",
+    "tokens": 61,
+    "metadata": {
+      "elements": [
+        "paragraph"
+      ],
+      "chunk_index": 0,
+      "source_file": "Полезные ссылки.md"
+    }
+  },
+  {
+    "text": "- Шпаргалка по разработке - [https://github.com/crescentpartha/CheatSheets-for-Developers](https://github.com/crescentpartha/CheatSheets-for-Developers)",
+    "tokens": 50,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "Полезные ссылки.md"
+    }
+  },
+  {
+    "text": "- Шпаргалка по командам SQL - [https://github.com/crescentpartha/CheatSheets-for-Developers/blob/main/CheatSheets/sql-cheatsheets.md](https://github.com/crescentpartha/CheatSheets-for-Developers/blob/main/CheatSheets/sql-cheatsheets.md)",
+    "tokens": 73,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "Полезные ссылки.md"
+    }
+  },
+  {
+    "text": "- [https://mad.firstmark.com/](https://mad.firstmark.com/) - карта технологий",
+    "tokens": 27,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "Полезные ссылки.md"
+    }
+  },
+  {
+    "text": "- [https://blog.devgenius.io/elt-is-dead-and-etlt-will-be-the-end-of-modern-data-processing-architecture-154b87c1cce0](https://blog.devgenius.io/elt-is-dead-and-etlt-will-be-the-end-of-modern-data-processing-architecture-154b87c1cce0) - про EtLT",
+    "tokens": 78,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "Полезные ссылки.md"
+    }
+  },
+  {
+    "text": "- [https://explain.dalibo.com/](https://explain.dalibo.com/) - визуализация плана запроса",
+    "tokens": 31,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "Полезные ссылки.md"
+    }
+  },
+  {
+    "text": "- [https://www.octopai.com/platform/](https://www.octopai.com/platform/)",
+    "tokens": 23,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "Полезные ссылки.md"
+    }
+  },
+  {
+    "text": "- [https://paimon.apache.org/](https://paimon.apache.org/) #DWH",
+    "tokens": 22,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "Полезные ссылки.md"
+    }
+  }
+]

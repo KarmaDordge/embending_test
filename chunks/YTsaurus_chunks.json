@@ -1,0 +1,14 @@
+[
+  {
+    "text": "#YT аналог hadoop( или даже hdfs + hive. как раз есть dfs кипарис, и все хранится как таблица, и даже есть ноды для хранения данных о таблицах, да и селект сразу можно делать) https://ytsaurus.tech/docs/ru/overview/try-yt",
+    "tokens": 81,
+    "metadata": {
+      "elements": [
+        "paragraph",
+        "paragraph"
+      ],
+      "chunk_index": 0,
+      "source_file": "YTsaurus.md"
+    }
+  }
+]

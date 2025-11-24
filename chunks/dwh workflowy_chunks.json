@@ -1,0 +1,612 @@
+[
+  {
+    "text": "доступность рто рпо RPO — Recovery Point Objective RTO — Recovery Time Objective 1 2 3 линия поддержки производительность расширения квот по требованию кубернетис и настройки трафиков hive metastore data governance data quality логирование и метрики функциональное тестирование етл пайплайн от заказчика с помощью которой тестируем платформу инжест дбт и аирфлоу",
+    "tokens": 129,
+    "metadata": {
+      "elements": [
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ],
+      "chunk_index": 0,
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "инжест дбт и аирфлоу партиционирование хадупа к s3 roll based матрицы конфликтных ролей",
+    "tokens": 40,
+    "metadata": {
+      "elements": [
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ],
+      "chunk_index": 1,
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Lead DWH - Первые шаги - Первый шаг к руководству командой в области Хранилища данных - это понимание сильных и слабых сторон, предпочтений и личностных качеств членов вашей команды. Хранилище данных включает в себя множество задач и ролей, таких как архитекторы данных, инженеры данных, аналитики данных, data sciense и data quality специалисты. К",
+    "tokens": 148,
+    "metadata": {
+      "chunk_index": 0,
+      "start_token": 0,
+      "end_token": 150,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "ожество задач и ролей, таких как архитекторы данных, инженеры данных, аналитики данных, data sciense и data quality специалисты. Каждая роль требует различных навыков, инструментов и подходов, и каждый член команды может иметь разный уровень опыта, знаний и заинтересованности в них. Зная свою команду, вы сможете распределять задачи, делегировать обязанности и обеспечивать",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 1,
+      "start_token": 100,
+      "end_token": 250,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "и заинтересованности в них. Зная свою команду, вы сможете распределять задачи, делегировать обязанности и обеспечивать обратную связь в соответствии с их способностями и целями. Вы также можете сформировать культуру уважения, доверия и сотрудничества среди членов вашей команды, признавая их вклад, решая их проблемы и способствуя общени",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 2,
+      "start_token": 200,
+      "end_token": 350,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "сотрудничества среди членов вашей команды, признавая их вклад, решая их проблемы и способствуя общению. - Второй шаг к руководству командой в области Хранилища данных - определить свое видение и четко донести его до команды. Проекты по созданию Хранилищ данных могут быть сложными, долгосрочными и многомерными, в них участвует м",
+    "tokens": 149,
+    "metadata": {
+      "chunk_index": 3,
+      "start_token": 300,
+      "end_token": 450,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "ы. Проекты по созданию Хранилищ данных могут быть сложными, долгосрочными и многомерными, в них участвует множество заинтересованных сторон, источников и целей. Как руководитель, вы должны иметь четкое и последовательное представление о том, чего вы хотите достичь, почему это важно и как это согласуется с бизнес-целями и стратегией. Вам также",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 4,
+      "start_token": 400,
+      "end_token": 550,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "о том, чего вы хотите достичь, почему это важно и как это согласуется с бизнес-целями и стратегией. Вам также необходимо донести свое видение до команды таким образом, чтобы вдохновить ее, мотивировать и направить. Вы можете использовать различные методы для передачи своего видения, такие как сторитэлинг, визуализация или презентация. Вы также можете привлечь команду к формированию св",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 5,
+      "start_token": 500,
+      "end_token": 650,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "для передачи своего видения, такие как сторитэлинг, визуализация или презентация. Вы также можете привлечь команду к формированию своего видения, запросив их отзывы и предложения, и какой вклад они могут внести. - Третий шаг к руководству командой в области Хранилища данных - планирование процесса и установление стандартов. Проекты по созданию Хранилищ данных могут быть",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 6,
+      "start_token": 600,
+      "end_token": 750,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "ой в области Хранилища данных - планирование процесса и установление стандартов. Проекты по созданию Хранилищ данных могут быть сложными, непредсказуемыми и итеративными, требующими постоянной координации, интеграции и проверки. Как руководитель, вы должны спланировать процесс и установить стандарты, чтобы обеспечить эффективную, результативную и последовательную работу вашей",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 7,
+      "start_token": 700,
+      "end_token": 850,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "уководитель, вы должны спланировать процесс и установить стандарты, чтобы обеспечить эффективную, результативную и последовательную работу вашей команды. Для планирования процесса вы можете использовать различные рамки, методологии и инструменты, такие как agile, scrum или waterfall. Вы также можете использовать различные стандарты, руководства и лучшие практики для установления критериев качества, безопасности и произ",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 8,
+      "start_token": 800,
+      "end_token": 950,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "же можете использовать различные стандарты, руководства и лучшие практики для установления критериев качества, безопасности и производительности, например ETL, моделирование данных или управление данными. Вы также можете отслеживать прогресс, измерять результаты и корректировать свои планы по мере необходимости. - Четвертый шаг к руководству командой в области Хранилища данных - это расшир",
+    "tokens": 149,
+    "metadata": {
+      "chunk_index": 9,
+      "start_token": 900,
+      "end_token": 1050,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "и планы по мере необходимости. - Четвертый шаг к руководству командой в области Хранилища данных - это расширение возможностей вашей команды и поддержка ее роста. Проекты по созданию хранилищ данных могут быть сложными, полезными и открывающими возможности для обучения членов вашей команды. Как руководитель, вы должны расширять возможности своей команды и подд",
+    "tokens": 149,
+    "metadata": {
+      "chunk_index": 10,
+      "start_token": 1000,
+      "end_token": 1150,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "крывающими возможности для обучения членов вашей команды. Как руководитель, вы должны расширять возможности своей команды и поддерживать их рост, предоставляя им необходимые ресурсы, самостоятельность и признание. Вы можете предоставить им необходимые ресурсы, обеспечив доступ к данным, инструментам и технологиям, в которых они нуждаются. Вы можете предоставить им необходимую автономи",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 11,
+      "start_token": 1100,
+      "end_token": 1250,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "обеспечив доступ к данным, инструментам и технологиям, в которых они нуждаются. Вы можете предоставить им необходимую автономию, позволив им принимать решения, решать проблемы и экспериментировать с новыми идеями. Вы можете обеспечить им необходимое признание, признавая их достижения, отмечая их успехи и поощряя их усилия. - Пятый шаг к р",
+    "tokens": 149,
+    "metadata": {
+      "chunk_index": 12,
+      "start_token": 1200,
+      "end_token": 1350,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "ое признание, признавая их достижения, отмечая их успехи и поощряя их усилия. - Пятый шаг к руководству командой в области Хранилища данных - это поощрение команды и ее вовлечение в работу. Проекты по созданию Хранилищ данных могут быть стрессовыми, утомительными и разочаровывающими для членов вашей команды. Как руководитель, вы долж",
+    "tokens": 149,
+    "metadata": {
+      "chunk_index": 13,
+      "start_token": 1300,
+      "end_token": 1450,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "ранилищ данных могут быть стрессовыми, утомительными и разочаровывающими для членов вашей команды. Как руководитель, вы должны поощрять свою команду и способствовать ее вовлеченности, создавая позитивную, поддерживающую и веселую рабочую атмосферу. Вы можете создать позитивную рабочую атмосферу, выражая свою признательность, благодарность",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 14,
+      "start_token": 1400,
+      "end_token": 1550,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "очую атмосферу. Вы можете создать позитивную рабочую атмосферу, выражая свою признательность, благодарность и оптимизм. Вы можете создать благоприятную рабочую обстановку, предлагая свои рекомендации, помощь и обратную связь. Вы можете создать веселую рабочую атмосферу, добавив в нее немного юмора, креативности и геймификации.",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 15,
+      "start_token": 1500,
+      "end_token": 1650,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": ". Вы можете создать веселую рабочую атмосферу, добавив в нее немного юмора, креативности и геймификации. - Шестой и последний шаг к руководству командой в области Хранилища данных - учиться у своей команды и совершенствовать свое руководство. Проекты по созданию Хранилищ данных могут быть глубокими, познавательными и преобра",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 16,
+      "start_token": 1600,
+      "end_token": 1750,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "шенствовать свое руководство. Проекты по созданию Хранилищ данных могут быть глубокими, познавательными и преобразующими для вас и членов вашей команды. Как руководитель, вы должны учиться у своей команды и совершенствовать свое лидерство, размышляя о своей работе, ища обратную связь и внедряя изменения. Вы можете проанализировать свою работ",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 17,
+      "start_token": 1700,
+      "end_token": 1850,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "лидерство, размышляя о своей работе, ища обратную связь и внедряя изменения. Вы можете проанализировать свою работу, спросив себя, что было хорошо, что было плохо и что можно улучшить. Вы можете искать обратную связь, спрашивая мнения, предложения и критику у членов своей команды, коллег и руководителей. Вы можете внедрить изменения, пр",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 18,
+      "start_token": 1800,
+      "end_token": 1950,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "ивая мнения, предложения и критику у членов своей команды, коллег и руководителей. Вы можете внедрить изменения, применяя полученный опыт, перенимая лучшие практики и избегая типичных ошибок.",
+    "tokens": 85,
+    "metadata": {
+      "chunk_index": 19,
+      "start_token": 1900,
+      "end_token": 1986,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Proof of Concept (PoC) - Доказательство концепции (proof of concept, PoC) — это доказательство осуществимости бизнес-идеи, основанное на исследованиях и, как правило, мелкомасштабном тестировании или предварительном пилотировании. PoC обычно документируется в тематическом исследовании или документе технико-экономического обоснования, содержащем вывод относительно об",
+    "tokens": 149,
+    "metadata": {
+      "chunk_index": 0,
+      "start_token": 0,
+      "end_token": 150,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "окументируется в тематическом исследовании или документе технико-экономического обоснования, содержащем вывод относительно общей жизнеспособности бизнес-идеи. PoC предназначен для ответа на большой вопрос «Годен/Не годен» для бизнес-идеи или проекта.",
+    "tokens": 110,
+    "metadata": {
+      "chunk_index": 1,
+      "start_token": 100,
+      "end_token": 211,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- **Cynefin framework** - [https://cleverics.ru/digital/2016/12/cynefin/](https://cleverics.ru/digital/2016/12/cynefin/) - [https://itchronicles.com/technology/cynefin-broadening-the-traditional-approach-to-leadership-and-decision-making/](https://itchronicles.com/technology/cynefin-broadening-the-traditional-approach-to-leadership-and-decision-making/)",
+    "tokens": 107,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Наставничество - [https://habr.com/ru/companies/alfa/articles/541368/](https://habr.com/ru/companies/alfa/articles/541368/)",
+    "tokens": 42,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Аналитика жизни - IT - DWH - Чистое программирование - AI - Найти способ работать на заграничную компанию находясь в России - Бизнес - заработок на неэффективности рынка - как найти эту неэффективность - всегда проверять свою идею относительно данного условия - Английский - Китайский",
+    "tokens": 122,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Архитектура - Этапы компаний при работе с данным - Начало работы с данными - минимальные усилия, решения под ключ - специалисты многостаночники общего профиля - Масштабирование на основе данных - Формальные практики работы с данными - Маштабируемая и надеждная архитектура - DevOps - DataOps - SRE - инжинер по надежности - внутр",
+    "tokens": 139,
+    "metadata": {
+      "chunk_index": 0,
+      "start_token": 0,
+      "end_token": 150,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Маштабируемая и надеждная архитектура - DevOps - DataOps - SRE - инжинер по надежности - внутренняя разработка решений только в случае конкурентного преимущества, за счет нее - Важно сохранять прагматическое лидерство - Управление на основе данных - автоматизация всех процессов получения и трансформации данных, а так же ее предоставления конечным пользователям -",
+    "tokens": 142,
+    "metadata": {
+      "chunk_index": 1,
+      "start_token": 100,
+      "end_token": 250,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Управление на основе данных - автоматизация всех процессов получения и трансформации данных, а так же ее предоставления конечным пользователям - Создание пользовательских инструментов и систем, для предоставления конкуретного преимущества компании - Еще больше внимание DataOps - Каталоги данных - Управление метаданными - Инженерия жизненного цикла данных - **Генерация** - исходная система - основные",
+    "tokens": 141,
+    "metadata": {
+      "chunk_index": 2,
+      "start_token": 200,
+      "end_token": 350,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "оги данных - Управление метаданными - Инженерия жизненного цикла данных - **Генерация** - исходная система - основные характеристики источника данных - аналоговые данные - цифровые данные - как хранятся данные в исходной системе - файлы - Excel - CSV - TXT - JSON - XML - API - БД(oltp и olap) - СУБД - система для управления базой данных(sql - это язык",
+    "tokens": 134,
+    "metadata": {
+      "chunk_index": 3,
+      "start_token": 300,
+      "end_token": 450,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "Excel - CSV - TXT - JSON - XML - API - БД(oltp и olap) - СУБД - система для управления базой данных(sql - это язык запросов не субд) - РСУБД - реляционная база данных - NoSQL - хранилище ключ-значение - хранилище документов - широкие столбцы - графовые бд - Neo4j - Специфичные языки запросов - SPARQL - RDF",
+    "tokens": 132,
+    "metadata": {
+      "chunk_index": 4,
+      "start_token": 400,
+      "end_token": 550,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "ов - широкие столбцы - графовые бд - Neo4j - Специфичные языки запросов - SPARQL - RDF - Десериализация - обратный процесс сериализации - BASE - «мягкое состояние» („soft state“) - «базовая доступность» („basically available“) - согласованность в конечном счёте» („eventual consistency“) - Сериализация - Это процесс преобраз",
+    "tokens": 136,
+    "metadata": {
+      "chunk_index": 5,
+      "start_token": 500,
+      "end_token": 650,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "(„basically available“) - согласованность в конечном счёте» („eventual consistency“) - Сериализация - Это процесс преобразования сложных структур данных, таких как объекты, массивы, словари и т.д., в более простой формат, который может быть сохранен в файле или передан через сеть. Сериализация используется для сохранения состояния объектов или передачи данных между программами. Результатом сериализации может быть текстовая строка или б",
+    "tokens": 147,
+    "metadata": {
+      "chunk_index": 6,
+      "start_token": 600,
+      "end_token": 750,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "ез сеть. Сериализация используется для сохранения состояния объектов или передачи данных между программами. Результатом сериализации может быть текстовая строка или бинарное представление, которое легко восстановить обратно в исходные данные. **Базы данных**",
+    "tokens": 82,
+    "metadata": {
+      "chunk_index": 7,
+      "start_token": 700,
+      "end_token": 784,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- SQL в целом - ![[Pasted image 20250821115251.png]] - все таки картинка не отвечает прозрачно на вопрос про последовательность а она следующая - from - join - where - group by - window - having - order by - оконные функции - distinct - select - distinct on () - дедуплицирует только по заданным колонкам( поле по которому работает данная функция должно быть в order by) - GROUP BY CUBE - GROUP BY GROUPING SETS - GROUP BY R",
+    "tokens": 134,
+    "metadata": {
+      "chunk_index": 0,
+      "start_token": 0,
+      "end_token": 150,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "цирует только по заданным колонкам( поле по которому работает данная функция должно быть в order by) - GROUP BY CUBE - GROUP BY GROUPING SETS - GROUP BY ROLLUP - примеры группировок SELECT category_id, EXTRACT (YEAR FROM sale_date) yr, region, SUM(total_line_price) FROM sale_lines GROUP BY yr,category_id,region; SELECT category_id, EXTRACT (YEAR FROM sale_date) yr, region, SUM(total_line_price) FROM sale_lines GROUP BY ROLLUP (yr,category_id,region); SELECT category_id, EXTRACT (YEAR FROM sale_date) yr, region, SUM(total",
+    "tokens": 145,
+    "metadata": {
+      "chunk_index": 1,
+      "start_token": 100,
+      "end_token": 250,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "TRACT (YEAR FROM sale_date) yr, region, SUM(total_line_price) FROM sale_lines GROUP BY ROLLUP (yr,category_id,region); SELECT category_id, EXTRACT (YEAR FROM sale_date) yr, region, SUM(total_line_price) FROM sale_lines GROUP BY CUBE (category_id,yr,region); SELECT category_id, EXTRACT (YEAR FROM sale_date) yr, region, SUM(total_line_price) FROM sale_lines GROUP BY GROUPING SETS ((category_id,region),(yr,region),(yr)); - CTE - Внутри `WITH` могут быть выполнены также выражения DML: `INSERT`, `UPDATE`, `DELETE`, анал",
+    "tokens": 148,
+    "metadata": {
+      "chunk_index": 2,
+      "start_token": 200,
+      "end_token": 350,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "_id,region),(yr,region),(yr)); - CTE - Внутри `WITH` могут быть выполнены также выражения DML: `INSERT`, `UPDATE`, `DELETE`, аналогично обычному `SELECT`. Они выполнятся один раз в начале работы скрипта. Выражения DML должны содержать фразу RETURNING, возвращая таким образом результат (например, удалённые/обновлённые строки), с которыми можно производить действия. В `SELECT` возможно использовать только одн",
+    "tokens": 148,
+    "metadata": {
+      "chunk_index": 3,
+      "start_token": 300,
+      "end_token": 450,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "таким образом результат (например, удалённые/обновлённые строки), с которыми можно производить действия. В `SELECT` возможно использовать только одну конструкцию `WITH`, модифицирующую данные.",
+    "tokens": 68,
+    "metadata": {
+      "chunk_index": 4,
+      "start_token": 400,
+      "end_token": 467,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- PostgresSQL - [https://github.com/postgresml/pgcat](https://github.com/postgresml/pgcat) - pgroll - Система для миграции схем БД - [https://github.com/xataio/pgroll](https://github.com/xataio/pgroll) - dblink - используется для связи между базами, может создавать вьюхи из других баз - CREATE EXTENSION dblink SCHEMA extensions; - для установки расширения - pgbouncer - pgbackrest - Patroni - ETCD - psql - терминальный",
+    "tokens": 138,
+    "metadata": {
+      "chunk_index": 0,
+      "start_token": 0,
+      "end_token": 150,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "баз - CREATE EXTENSION dblink SCHEMA extensions; - для установки расширения - pgbouncer - pgbackrest - Patroni - ETCD - psql - терминальный клиент для работы с PostgreSQL",
+    "tokens": 51,
+    "metadata": {
+      "chunk_index": 1,
+      "start_token": 100,
+      "end_token": 156,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Clickhouse",
+    "tokens": 3,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- DuckDB",
+    "tokens": 3,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Greenplum - **MPP** — **massively parallel processing**, или массивно-параллельная обработка данных. Такая архитектура весьма сложно устроена под капотом, но ее можно свести к простому концептуальному описанию. Это умная автоматическая разбивка данных по разным серверам (шардинг) с умной автоматической системой выполнения запросов к этим данным. Всё вместе это позволяет хранить петабайты",
+    "tokens": 149,
+    "metadata": {
+      "chunk_index": 0,
+      "start_token": 0,
+      "end_token": 150,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "серверам (шардинг) с умной автоматической системой выполнения запросов к этим данным. Всё вместе это позволяет хранить петабайты записей и выполнять запросы к ним за вполне разумный срок. - Партиционирование - [https://docs.arenadata.io/ru/ADB/current/concept/data-model/tables/partitioning.html](https://docs.arenadata.io/ru/ADB/current/concept/data-model/tables/partitioning.html) - [https://habr.com/ru/companies/tinkoff/articles/205454",
+    "tokens": 150,
+    "metadata": {
+      "chunk_index": 1,
+      "start_token": 100,
+      "end_token": 250,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "-model/tables/partitioning.html](https://docs.arenadata.io/ru/ADB/current/concept/data-model/tables/partitioning.html) - [https://habr.com/ru/companies/tinkoff/articles/205454/](https://habr.com/ru/companies/tinkoff/articles/205454/) - [https://github.com/kongyew/awesome-greenplum](https://github.com/kongyew/awesome-greenplum) - - [https://habr.com/ru/companies/glowbyte/articles/711206/](https://habr.com/ru/companies/glowbyte/articles/711206/) - GP обзор фич от glowbite",
+    "tokens": 146,
+    "metadata": {
+      "chunk_index": 2,
+      "start_token": 200,
+      "end_token": 349,
+      "forced_split": true,
+      "element_type": "top_level_list_section",
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- BigQuery",
+    "tokens": 3,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Snowflake",
+    "tokens": 3,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Teradata",
+    "tokens": 3,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Databricks",
+    "tokens": 4,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Apache Druid - [https://druid.apache.org/](https://druid.apache.org/) - [https://habr.com/ru/articles/809751/](https://habr.com/ru/articles/809751/)",
+    "tokens": 47,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "dwh workflowy.md"
+    }
+  },
+  {
+    "text": "- Коннекторы БД - grpc - jdbc - odbc",
+    "tokens": 16,
+    "metadata": {
+      "element_type": "top_level_list_section",
+      "chunk_index": 0,
+      "source_file": "dwh workflowy.md"
+    }
+  }
+]
